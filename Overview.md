@@ -3,16 +3,19 @@ The Mercy system is a NodeJS web application that uses a MySQL database for data
 ## NodeJS and Major Third-party Modules
 
 - [Express 3.x](http://expressjs.com/)
+   - A great way to make a NodeJS web application.
 - [Bookshelf](http://bookshelfjs.org/)
-   - An ORM
+   - An nice ORM using promises.
 - [Passport](http://passportjs.org/)
-   - Authentication
+   - Authentication made simple.
 - [PdfKit](http://pdfkit.org/)
-   - Report output in PDF format.
+   - Report output in PDF format easily.
+- [Jade](https://github.com/visionmedia/jade)
+   - A nice way to work (not work) with HTML.
 
-See [Installation](./Installation) for installation details.
+Of course, there are many other modules than these (see package.json). See [Installation](./Installation) for installation details.
 
-## MySQL Change Logs
+## MySQL Changes are Logged
 
 For tables involving patient information, all changes are stored in separate log tables preserving the following information:
 
@@ -25,6 +28,9 @@ All changes are preserved indefinitely and allow the reconstruction of historica
 
 At the current time, the user interface to access and view/print these historical changes is partial and rudimentary at best - there is a lot more work that needs to be done to allow the users in the supervisor role convenient access to the information. In spite of this, the historical information is being preserved even if the access to it is not yet convenient.
 
+## NodeJS Clusters
+
+NodeJS runs in a cluster configuration using the [Recluster](https://github.com/doxout/recluster) module. This allows issues/bugs/failures in a user's request to be handled gracefully without affecting other users or taking down the system. Requests that end in failure are logged and the thread that managed the request is stopped and recreated. In addition, the number of clusters employed will correspond to the number of CPU cores that are available. The result is a stable application.
 
 
 
