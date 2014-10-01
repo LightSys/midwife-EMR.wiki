@@ -9,7 +9,7 @@
 - [[Priority Barcodes|Priority-Barcodes]]
 - [[Tablets|Tablets]]
 - [[Reports|Reports]]
-- [[User Profile|User-Profile]]
+- [[User Profiles|User-Profiles]]
 
 ### System Documentation
 
