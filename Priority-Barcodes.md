@@ -2,7 +2,7 @@ The Mercy system has the capability, but not the requirement, of using priority 
 
 When patients arrive for their prenatal exams, each are given a priority number which is a laminated badge with a number on it. The badges are collected after the exam and are reused the next day. This system was in place and being used successfully before this software was developed.
 
-The integration of the priority numbers with the software is achieved by a barcode being attached to each badge that allows staff to scan the badge at the various points of interaction during the prenatal exam (see [[Workflow|Workflow]]).
+The integration of the priority numbers with the software is achieved by a barcode being attached to each badge that allows staff to scan the badge at the various points of interaction during the prenatal exam (see [[Workflow|Workflow]]). In the image below, only the barcode (including the human-readable number) needs to be attached to the badge. The priority number displayed is just to make it easy to know which badge the barcode gets attached to.
 
 ![Partial page of a priority barcode sheet](https://raw.githubusercontent.com/kbsymanz/mercy-maternity/master/docs/images/Priority-Barcode-Sheet.png "Partial page of a priority barcode sheet")
 
