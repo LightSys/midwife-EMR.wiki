@@ -24,4 +24,14 @@ Note that the checkout can be done by the guard or staff at the exit of the buil
 
 ## Returning Patient Workflow
 
+**Sign-in:** the patient enters the building and the staff looks up the patient by name or other identifying information in the system. The priority badge barcode is scanned into the system associating the patient with the priority number for the day. The patient is given the priority badge to use while in the building.
 
+**Waiting area:** the patients wait in a waiting area and often are able to watch health related videos, etc.
+
+**Charts-pulled:** the patient charts are pulled by staff by referring to the Priority List screen. This is a real-time list of patients that have arrived and been assigned priority numbers. Eventually the goal is to go paper-less but in the meantime charts are pulled.
+
+**Weight/BP:** the clerks take the patient's weight and blood pressure readings and enter the same into a new prenatal record for the patient.
+
+**Prenatal exam:** the prenatal exam is done by the midwife. This is done the same way as the new patient workflow above.
+
+**Check out:** the patient returns the priority badge and the barcode on the badge is used to check the patient out of the system. Like the new patient workflow above, this can be done by the midwife after the prenatal exam is complete or by the staff at the building exit.
