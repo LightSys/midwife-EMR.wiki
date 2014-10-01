@@ -28,6 +28,8 @@ Note that the checkout can be done by the guard or staff at the exit of the buil
 
 ## Returning Patient Workflow
 
+![Returning Patient Workflow](https://raw.githubusercontent.com/kbsymanz/mercy-maternity/master/docs/activity/PrenatalReturningPatientWorkflow-1.png
+
 **Sign-in:** the patient enters the building and the staff looks up the patient by name or other identifying information in the system. The priority badge barcode is scanned into the system associating the patient with the priority number for the day. The patient is given the priority badge to use while in the building.
 
 **Waiting area:** the patients wait in a waiting area and often are able to watch health related videos, etc.
