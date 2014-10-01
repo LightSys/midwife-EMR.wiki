@@ -8,6 +8,10 @@ There are a number of stages that the patients flow through in order to complete
 
 ## New Patient Workflow
 
+![New Patient Workflow](https://raw.githubusercontent.com/kbsymanz/mercy-maternity/master/docs/activity/PrenatalNewPatientWorkflow-1.png)
+
+There is a lot of freedom in how workflows are designed. The steps below should be taken as one way it could be done (and the careful observer might notice that the diagram above varies from the prose below). The point is that workflows are site specific.
+
 **Sign-in:** the patient signs in at the entrance and receives their priority number. At this point the new patient is not in the computer system but their priority number (with barcode, see [[Priority Barcodes|Priority-Barcodes]]) is known. Basically the Mercy application knows a person with priority number 1 has arrived but it does not know yet who that is. Postponing the entering of patient data until a little later in the process allows the patients to come into a waiting room without causing a backlog of people at the entrance to the building.
 
 **Waiting area:** the patient waits for their turn, based upon priority number, to have the general information entered into the computer system by the clerk and later for their midwife interview. While the patient waits, the patient completes a one page form that collects general information such as name and address as well as questions about the patient's current health and family history.
