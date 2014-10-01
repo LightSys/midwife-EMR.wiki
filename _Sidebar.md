@@ -7,6 +7,7 @@
 - [[User Roles|User-Roles]]
 - [[Workflow|Workflow]]
 - [[Priority Barcodes|Priority-Barcodes]]
+- [[Tablets|Tablets]]
 
 ### System Documentation
 
