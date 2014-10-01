@@ -8,6 +8,7 @@
 - [[Workflow|Workflow]]
 - [[Priority Barcodes|Priority-Barcodes]]
 - [[Tablets|Tablets]]
+- [[Reports|Reports]]
 
 ### System Documentation
 
