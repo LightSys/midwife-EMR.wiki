@@ -1,4 +1,6 @@
-# Mercy Maternity Documentation
+# Documentation
+
+[[Wiki Home|Home]]
 
 ### User Documentation
 
