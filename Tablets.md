@@ -6,7 +6,7 @@ In our tests the Chrome browser seems to work best but use your own judgement. M
 
 The initial perceived need for tablets arose due to the lack of space for normal computers in the clinic prenatal exam area. Tablets were the only reasonable means to implement in the environment of this particular clinic.
 
-![Search screen on the tablet](https://raw.githubusercontent.com/kbsymanz/mercy-maternity/master/docs/images/Search-Tablet.png)
+![Add prenatal exam on the tablet](https://raw.githubusercontent.com/kbsymanz/mercy-maternity/master/docs/images/AddPrenatalExam-Tablet.png)
 
 ## Future possibilities
 
