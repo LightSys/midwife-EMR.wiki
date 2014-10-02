@@ -70,6 +70,48 @@ activity.
 
 **cfg.cookie.secret**: set this to something unique to you.
 
+- Configure the database
+
+The database must be created and loaded with mostly empty tables except for
+some lookup tables that have suggested values (which you can adjust to your
+needs). Create a database user that has rights to the database using the
+`database/sql/create_user.sql` as a guide. Make sure to properly set the
+configuration values above.
+
+```
+cd database/sql
+mysql -h <DatabaseHost> -u <DatabaseUser> -p <DatabaseName>
+```
+
+From within `mysql` (or whatever MySQL client you use) load these scripts.
+
+```
+source create_tables.sql
+source create_log_tables.sql
+source create_log_triggers.sql
+source load_default_data.sql
+```
+
+Note that the `load_default_data.sql` adds a user named admin to the
+administrator role for the application with a default password of `admin`. If
+you do not want this password, use the following steps to derive a hash for
+the password that you do want. Otherwise, you can always change it by getting
+the application running, logging in as admin, and change your password in the
+user administration section or your profile.
+
+**Only do this if you want to change the admin user's password before bringing
+the system up.** From the top-level directory of the mercy application, enter
+Nodejs interactively by typing `node` and enter.
+
+```
+var bcrypt = require('bcrypt');
+var salt = bcrypt.genSaltSync(10);
+var hash = bcrypt.hashSync("YourSuperSecretPassword", salt);
+console.log(hash);
+```
+
+Now put this hash in the `database/sql/create_user.sql` script and use mysql
+to run/load that file.
 
 ### Server Installation
 
