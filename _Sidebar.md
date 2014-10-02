@@ -14,3 +14,4 @@
 ### System Documentation
 
 - [[Overview|Overview]]
+- [[Installation|Installation]]
