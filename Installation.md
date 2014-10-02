@@ -13,10 +13,11 @@ The minimal required in order to bring up the system (such as in a development e
 
 - Get the source code
 
-    git clone https://github.com/kbsymanz/mercy-maternity.git
-    cd mercy-maternity
-    npm install
-
+```
+git clone https://github.com/kbsymanz/mercy-maternity.git
+cd mercy-maternity
+npm install
+```
 
 ### Server Installation
 
