@@ -50,6 +50,8 @@ Edit the appropriate configuration file to insure that at least the following se
 
 **cfg.tls.key**: JS to read in the private server key, e.g. `fs.readFileSync('cert/serverKey.pem');`. Set to false to disable SSL entirely (not recommended for production).
 
+**cfg.tls.cert**: JS to read in the server certificate, e.g. `fs.readFileSync('cert/serverCrtBundle.pem');`.
+
 
 
 
