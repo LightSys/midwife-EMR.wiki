@@ -11,7 +11,7 @@ The minimal required in order to bring up the system (such as in a development e
    - Of course it might be easiest to install with the package management system of your OS.
 - Git (or get the source as a zip file)
 
-#### Nodejs
+#### Install the application
 
 - Get the source code
 
@@ -19,7 +19,25 @@ The minimal required in order to bring up the system (such as in a development e
 git clone https://github.com/kbsymanz/mercy-maternity.git
 cd mercy-maternity
 npm install
+npm install -g grunt-cli
+grunt
+npm install -g bower
+bower install
 ```
+
+- Configure the application
+
+The configuration file is in <ApplicationRoot>/config. The file is named config.NODE_ENV.js where NODE_ENV is the value of the NODE_ENV environmental variable. Examples:
+
+```
+NODE_ENV=development node ./cluster.js
+```
+
+will use config.development.js as the configuration file.
+
+Edit the appropriate configuration file to insure that at least the following settings are appropriate for your environment. See [[Configuration|Configuration]] for more details.
+
+
 
 ### Server Installation
 
