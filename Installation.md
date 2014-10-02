@@ -23,11 +23,12 @@ npm install -g grunt-cli
 grunt
 npm install -g bower
 bower install
+cp config/config.global.js config/config.development.js
 ```
 
 - Configure the application
 
-The configuration file is in <ApplicationRoot>/config. The file is named config.NODE_ENV.js where NODE_ENV is the value of the NODE_ENV environmental variable. Examples:
+The configuration file is in `<ApplicationRoot>`/config. The file is named config.NODE_ENV.js where NODE_ENV is the value of the NODE_ENV environmental variable. Examples:
 
 ```
 NODE_ENV=development node ./cluster.js
@@ -36,6 +37,14 @@ NODE_ENV=development node ./cluster.js
 will use config.development.js as the configuration file.
 
 Edit the appropriate configuration file to insure that at least the following settings are appropriate for your environment. See [[Configuration|Configuration]] for more details.
+
+**cfg.site.title**: the name of your site
+**cfg.site.languagesMap**: eliminate what you don't need or leave it. Can add to it later.
+**cfg.host.name**: what host will this run on.
+**cfg.host.port**: what is the non-SSL port it will listen on (if only to redirect to the SSL port).
+**cfg.host.tlsPort**: the SSL port.
+**cfg.tls.key**: JS to read in the private server key, e.g. `fs.readFileSync('cert/serverKey.pem');`. Set to false to disable SSL entirely (not recommended for production).
+
 
 
 
