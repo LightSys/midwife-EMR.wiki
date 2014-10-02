@@ -15,3 +15,5 @@
 
 - [[Overview|Overview]]
 - [[Installation|Installation]]
+- [[Configuration|Configuration]]
+

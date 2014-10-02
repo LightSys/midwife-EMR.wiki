@@ -23,7 +23,7 @@ npm install -g grunt-cli
 grunt
 npm install -g bower
 bower install
-cp config/config.global.js config/config.development.js
+cp config/config.sample.js config/config.development.js
 ```
 
 - Configure the application
@@ -52,7 +52,23 @@ Edit the appropriate configuration file to insure that at least the following se
 
 **cfg.tls.cert**: JS to read in the server certificate, e.g. `fs.readFileSync('cert/serverCrtBundle.pem');`.
 
+**cfg.database.db**: name of the database.
 
+**cfg.database.host**: name of the server the database is located on, e.g.
+`localhost`.
+
+**cfg.database.port**: port the server is listening on, e.g. `3306`.
+
+**cfg.database.dbUser**: username for the database.
+
+**cfg.database.dbPass**: password for the database.
+
+**cfg.cache.userTTL**: time in seconds users can remain logged in without
+activity.
+
+**cfg.session.secret**: set this to something unique to you.
+
+**cfg.cookie.secret**: set this to something unique to you.
 
 
 ### Server Installation
