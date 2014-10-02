@@ -15,5 +15,10 @@
 
 - [[Overview|Overview]]
 - [[Installation|Installation]]
-- [[Configuration|Configuration]]
+- [[Configuration Details|Configuration]]
+- [[Schema|Schema]]
+- [[i18n|i18n]]
+- [[SSL|SSL]]
+- [[Generating Barcodes|Generating-Barcodes]]
+- [[Custom Fields|Custom-Fields]]
 
