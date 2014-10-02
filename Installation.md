@@ -10,6 +10,9 @@ The minimal required in order to bring up the system (such as in a development e
 - [MySQL](http://dev.mysql.com/) or [MariaDB](https://mariadb.org/)
    - Of course it might be easiest to install with the package management system of your OS.
 - Git (or get the source as a zip file)
+- Linux with the toolset necessary for compilation installed.
+  - In Ubuntu, these packages need to be installed:
+    - curl build-essential openssl libssl-dev git python
 
 #### Install the application
 
@@ -20,9 +23,9 @@ git clone https://github.com/kbsymanz/mercy-maternity.git
 cd mercy-maternity
 npm install
 npm install -g grunt-cli
-grunt
 npm install -g bower
 bower install
+grunt
 cp config/config.sample.js config/config.development.js
 ```
 
@@ -50,7 +53,7 @@ Edit the appropriate configuration file to insure that at least the following se
 
 **cfg.tls.key**: JS to read in the private server key, e.g. `fs.readFileSync('cert/serverKey.pem');`. Set to false to disable SSL entirely (not recommended for production).
 
-**cfg.tls.cert**: JS to read in the server certificate, e.g. `fs.readFileSync('cert/serverCrtBundle.pem');`.
+**cfg.tls.cert**: JS to read in the server certificate, e.g. `fs.readFileSync('cert/serverCrtBundle.pem');`. If TLS is not to be used, comment out this line so the application does not try to read in a file that probably is not there.
 
 **cfg.database.db**: name of the database.
 
@@ -112,6 +115,18 @@ console.log(hash);
 
 Now put this hash in the `database/sql/create_user.sql` script and use mysql
 to run/load that file.
+
+- Start the application
+
+From the top-level of the application directory you can start the server.
+
+```
+NODE_ENV=development node ./cluster.js
+```
+
+You should see no errors and according to how you set up your configuration
+file, you should be able to use your web browser to access the application and
+login as the admin user.
 
 ### Server Installation
 
