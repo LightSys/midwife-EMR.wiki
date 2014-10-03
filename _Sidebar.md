@@ -15,6 +15,7 @@
 
 - [[Overview|Overview]]
 - [[Installation|Installation]]
+- [[Server Installation|Server-Installation]]
 - [[Configuration Details|Configuration]]
 - [[Schema|Schema]]
 - [[i18n|i18n]]
