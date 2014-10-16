@@ -200,7 +200,7 @@ server {
   ssl_certificate /etc/nginx/ssl/mercyserver.org.crt.pem;
   ssl_certificate_key /etc/nginx/ssl/mercyserver.org.key.pem;
   ssl_session_timeout 30m;
-  ssl_protocols SSLv3 TLSv1;
+  ssl_protocols TLSv1 TLSv1.1 TLSv1.2;
   ssl_ciphers AES128-GCM-SHA256:RC4:HIGH:!MD5:!aNULL:!EDH;
   ssl_prefer_server_ciphers on;
   location / {
