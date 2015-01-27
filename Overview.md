@@ -1,4 +1,4 @@
-The Mercy system is a NodeJS web application that uses a MySQL database for data storage. It is designed to run on a server, preferably as a service if in a production setting. Users access the system via web browsers from laptops/desktops or tablets using connections secured by SSL.
+The Midwife-EMR system is a NodeJS web application that uses a MySQL database for data storage. It is designed to run on a server, preferably as a service if in a production setting. Users access the system via web browsers from laptops/desktops or tablets using connections secured by SSL.
 
 ### NodeJS and Major Third-party Modules
 

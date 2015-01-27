@@ -25,7 +25,7 @@ This solution has the following features:
   clients on the local network for the domain name that the server uses. This
   will allow the SSL connection to work properly.
 - The wireless router(s) will be configured to offer all DHCP clients the
-  mercy server local IP address as the primary DNS server in order to insert
+  midwife-EMR server local IP address as the primary DNS server in order to insert
   the local IP address for the domain name instead of the public IP address
   (which may be parked, etc.).
 
@@ -80,7 +80,7 @@ nvm alias default 0.10
 nvm use 0.10
 ```
 
-#### Install the Mercy application
+#### Install the Midwife-EMR application
 
 See [[Installation|Installation]] for these instructions because they are the
 same. The application should be installed somewhere that the dedicated user
@@ -126,7 +126,7 @@ directories, location of node, etc. per your environment.
 
 
 ```
-description "Mercy Server"
+description "Midwife-EMR Server"
 author "Your Name"
 start on runlevel [2345]
 stop on runlevel [016]
@@ -138,13 +138,13 @@ chdir /var/local/mercy1/mercy1
 pre-start script
   dt=$(date)
   echo "---------------------------------------------------------"
-  echo "$dt Starting Mercy Server"
+  echo "$dt Starting Midwife-EMR Server"
   echo "---------------------------------------------------------"
 end script
 pre-stop script
   dt=$(date)
   echo "---------------------------------------------------------"
-  echo "$dt Stopping Mercy Server"
+  echo "$dt Stopping Midwife-EMR Server"
   echo "---------------------------------------------------------"
 end script
 exec /var/local/mercy1/.nvm/v0.10.32/bin/node cluster.js
@@ -161,7 +161,7 @@ exec /var/local/mercy1/.nvm/v0.10.32/bin/node cluster.js
 #### Install SSL Certificates
 
 Using a reverse proxy, the SSL key and certificate need to be installed in two
-locations for Nginx and the Mercy application.
+locations for Nginx and the Midwife-EMR application.
 
 The key and certificate files are installed in `<ApplicationRoot>/cert/` and
 the corresponding entries in the appropriate configuration file in
@@ -180,7 +180,7 @@ following content (revised according to your tastes).
 # -------------------------------------------------------------------
 # mercyApp
 #
-# Nginx server configuration for the Mercy application.
+# Nginx server configuration for the Midwife-EMR application.
 # -------------------------------------------------------------------
 # HTTP Server
 server {
@@ -211,8 +211,8 @@ server {
 ```
 
 Naturally, you will need to adjust IP addresses, ports, domain names, etc for
-your situation. The above setup will reverse proxy the Mercy application on
-both the SSL and non-SSL ports. (When the Mercy application is configured to
+your situation. The above setup will reverse proxy the Midwife-EMR application on
+both the SSL and non-SSL ports. (When the Midwife-EMR application is configured to
 use SSL, it only uses the non-SSL port to forward requests to the SSL port for
 login.)
 

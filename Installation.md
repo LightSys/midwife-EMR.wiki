@@ -1,6 +1,6 @@
 ### Basic installation
 
-The minimal required in order to bring up the system (such as in a development environment or to test) is Nodejs and MySQL. Development and testing has been done using Ubuntu Linux. Your mileage may vary with Mac or Windows. Running Mercy within a Linux instance running in [VirtualBox](https://www.virtualbox.org/) is known to work well.
+The minimal required in order to bring up the system (such as in a development environment or to test) is Nodejs and MySQL. Development and testing has been done using Ubuntu Linux. Your mileage may vary with Mac or Windows. Running Midwife-EMR within a Linux instance running in [VirtualBox](https://www.virtualbox.org/) is known to work well.
 
 #### Prerequisites
 
@@ -19,8 +19,8 @@ The minimal required in order to bring up the system (such as in a development e
 - Get the source code
 
 ```
-git clone https://github.com/kbsymanz/mercy-maternity.git
-cd mercy-maternity
+git clone https://github.com/kbsymanz/midwife-EMR.git
+cd midwife-EMR
 npm install
 npm install -g grunt-cli
 npm install -g bower
@@ -103,7 +103,7 @@ the application running, logging in as admin, and change your password in the
 user administration section or your profile.
 
 **Only do this if you want to change the admin user's password before bringing
-the system up.** From the top-level directory of the mercy application, enter
+the system up.** From the top-level directory of the Midwife-EMR application, enter
 Nodejs interactively by typing `node` and enter.
 
 ```

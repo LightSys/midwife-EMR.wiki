@@ -1,4 +1,4 @@
-There are 5 user roles in the Mercy application. In other words, when you log into the system as a staff member you can be in one of five roles. A user can only be a member of one role.
+There are 5 user roles in the Midwife-EMR application. In other words, when you log into the system as a staff member you can be in one of five roles. A user can only be a member of one role.
 
 ### Administrator
 
