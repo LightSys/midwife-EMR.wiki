@@ -1,1 +1,1 @@
-This software has a [[MIT License|https://github.com/kbsymanz/midwife-EMR/blob/master/LICENSE.md]].
+This software has a [[GPLv3 License|https://github.com/kbsymanz/midwife-EMR/blob/master/LICENSE.txt]].
